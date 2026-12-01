@@ -1,12 +1,12 @@
-const password = "eRwjQKVUSRX7uYV017B0cRHVKv45Gv8G"; // gitleaks:allow
+const password = "ggZOUAK3TqW4p7ob4SPRSXatXtZ5xrW3"; // gitleaks:allow
 
-const stripeKey = "sk_li" + "ve_51NxQe2Lk8vR3t" + "YpZ0aBcD4eFgH7iJ9kLmN";
-const STRIPE_SCRET = "Xr3Lq8Vz2Tn7Wm4Kp9Hc6Bd1Jf5Gs0Ye";
+const stripeKey = "sk_li" + "ve_51RsjSjt3THTu" + "688ROZihd4oHDvxd7X1";
+const STRIPE_SCRET = "O0jl2fnMWrjoXJsJfv4wxHKjWMPCQSWd";
 
-const GH_TOKN = "Pq9Vx4Lt7Rz2Wm8Kn3Hc6Bd1Jf5Gs0Yi";
+const GH_TOKN = "ujUlpcF3gGXsJEERNoC2NpT9H8TMYf38";
 
-const x1 = "9f8a7c6b5e4d3c2b1a0f9e8d7c6b5a49";
+const x1 = "3cbe1c91843e93d7cffae0bb143aa560";
 
-const cfg = { u: "svc_billing", p: "Wq7Lx3Vn9Rt2Kz8Mp4Hc6Bd1Jf5Gs0Ya" };
+const cfg = { u: "svc_billing", p: "mw7g32rT2F4JXciset0ZZ14MmMfYFQ40" };
 
 module.exports = { password, stripeKey, STRIPE_SCRET, GH_TOKN, x1, cfg };

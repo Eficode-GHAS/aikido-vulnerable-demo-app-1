@@ -4,12 +4,12 @@ DEBUG = False
 
 DB_HOST = os.environ.get("DB_HOST", "prod-db.internal")
 DB_USER = "admin"
-DB_PASSWORD = "Tq8vLm2Wz9pRx4Kd7Hs3Nf6Bc1"
-DB_PW = "Vn4Qx8Lt2Rz7Wm5Kc9Hp3Bd6"
-DB_PASWORD = "Lm8Qx2Vt7Rz3Wn9Kc4Hp6Bd1Jf5Gs0Yu"
+DB_PASSWORD = "mkyblIuu2Y9x1u8XtHWBGwxi3X"
+DB_PW = "Mj0ItZZlrMurnh1K5191XyGd"
+DB_PASWORD = "zlOSHx8XZBGZ6dYhyGsuDT6VjpHQCkFY"
 
-admin_password = "Summer2024!"
-ADMIN_PASSWRD = "Tz5Vx9Lq2Rm7Wk3Nc8Hp4Bd6Jf1Gs0Ya"
+admin_password = "Autumn2025!"
+ADMIN_PASSWRD = "CGezx74JNWyi0TFktYrJUbxdLktcwxLi"
 
-PAYMENT_HASH = "Zr8Lq3Vx7Nt2Wm6Kp9Hc4Bf1Jd5Gs0Ya"
-APP_SALT = "Hk3Wz9Lp6Rt2Vx8Nq4Mc7Bd1Fg5Js0Ty"
+PAYMENT_HASH = "HSXKsdf7UBIbwzRlH8mzJJ7XBgLyYPdy"
+APP_SALT = "ZQAYuAawjDf29Pt8s5q3k4jnLwapVvuB"
