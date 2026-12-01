@@ -1,3 +1,6 @@
 .env
 
 node_modules
+__pycache__/
+sast-bench/csharp/bin/
+sast-bench/csharp/obj/
